@@ -24,10 +24,7 @@ Purpose
 • Itdefines what should be displayed when an object is printed.
 • Without this method, Python displays the object's memory location, which is not
 useful to users.
-• Thismethod is intended for end users rather than developers.
-              Syntax
-def __str__(self):
-return string
+• This method is intended for end users rather than developers
 
     2.2 Formal String Representation ( __repr__() ) 
 • The__repr__() method provides an official or developer-oriented representation of an
